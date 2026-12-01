@@ -1,9 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 720px)" srcset="assets/hero-dark-mobile.svg">
-  <source media="(prefers-color-scheme: light) and (max-width: 720px)" srcset="assets/hero-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Ufuk Bakan — Senior Software Engineer. Systems, interfaces and the tools between them." width="100%">
-</picture>
+<picture><source media="(min-width: 769px) and (prefers-color-scheme: light)" srcset="assets/hero-light.svg"><source media="(max-width: 768px) and (prefers-color-scheme: light)" srcset="assets/hero-light-mobile.svg"><source media="(min-width: 769px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><source media="(max-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-mobile.svg"><img src="assets/hero-light.svg" alt="Ufuk Bakan — Senior Software Engineer. Systems, interfaces and the tools between them." width="100%"></picture>
 
 Fintech products are my main ground: checkout and payment flows, data migrations, and the client applications around them. I also build open-source frameworks and libraries.
 
