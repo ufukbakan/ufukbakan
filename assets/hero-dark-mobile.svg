@@ -1,0 +1,477 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="480" height="450" viewBox="0 0 480 450" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Ufuk Bakan — Senior Software Engineer at Ounass</title>
+  <desc id="heroDesc">Systems, interfaces and the tools between them. Creator of Carats and Instant Docs.</desc>
+
+  <g font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" fill="#E6EDF3" text-rendering="geometricPrecision">
+    <rect x="0" y="18" width="28" height="3" rx="1.5" fill="#F2B84B"/>
+    <text x="0" y="46" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="1.8" fill="#8B949E">SENIOR SOFTWARE ENGINEER &#183; OUNASS</text>
+
+    <text x="0" y="102" font-size="42" font-weight="600" letter-spacing="-1.5">Ufuk Bakan<tspan fill="#F2B84B">.</tspan></text>
+
+    <text x="0" y="132" font-size="14" fill="#8B949E">Systems, interfaces and the tools between them.</text>
+  </g>
+  <svg id="bongo-cat-svg" class="mode-auto" x="8" y="160" width="464" height="261" viewBox="0 0 800 450" role="img" aria-label="Bongo cat typing on a keyboard">
+
+        <defs>
+          <!-- Inner canvas clip path so everything stays crisply inside the pastel pink frame -->
+          <clipPath id="canvas-clip">
+            <rect x="18" y="18" width="764" height="414" rx="4"/>
+          </clipPath>
+
+          <!-- Clip path for desk surface so keyboard/coffee shadow layers cleanly -->
+          <clipPath id="above-desk-clip">
+            <polygon points="18,18 782,18 782,366 18,215"/>
+          </clipPath>
+        </defs>
+
+        <style>
+          /* Core SVG Animation Tokens */
+          #bongo-cat-svg {
+            --cycle: 0.34s;
+          }
+
+          /* 1. Cat Head &amp; Body Squash-and-Stretch Bob */
+          @keyframes cat-bob {
+            0%, 100% {
+              transform: translateY(0px) scale(1, 1);
+            }
+            25% {
+              transform: translateY(3.5px) scale(1.012, 0.985);
+            }
+            50% {
+              transform: translateY(-1px) scale(0.995, 1.006);
+            }
+            75% {
+              transform: translateY(3.5px) scale(1.012, 0.985);
+            }
+          }
+
+          /* 2. Left Paw Slap Cycle (Starts down on keyboard, lifts up at 50%) */
+          @keyframes left-paw-down-anim {
+            0%, 42%, 92%, 100% {
+              opacity: 1;
+              transform: translateY(0px);
+            }
+            46%, 88% {
+              opacity: 0;
+              transform: translateY(-8px);
+            }
+          }
+
+          @keyframes left-paw-up-anim {
+            0%, 42%, 92%, 100% {
+              opacity: 0;
+              transform: translateY(10px) rotate(6deg);
+            }
+            48%, 84% {
+              opacity: 1;
+              transform: translateY(0px) rotate(0deg);
+            }
+            65% {
+              opacity: 1;
+              transform: translateY(-4px) rotate(-2deg);
+            }
+          }
+
+          /* 3. Right Paw Slap Cycle (Starts raised showing pink toe beans, slaps down at 50%) */
+          @keyframes right-paw-up-anim {
+            0%, 38% {
+              opacity: 1;
+              transform: translateY(0px) rotate(0deg);
+            }
+            18% {
+              opacity: 1;
+              transform: translateY(-4px) rotate(2deg);
+            }
+            44%, 92% {
+              opacity: 0;
+              transform: translateY(12px) rotate(-6deg);
+            }
+            96%, 100% {
+              opacity: 1;
+              transform: translateY(0px) rotate(0deg);
+            }
+          }
+
+          @keyframes right-paw-down-anim {
+            0%, 40%, 94%, 100% {
+              opacity: 0;
+              transform: translateY(-8px);
+            }
+            45%, 89% {
+              opacity: 1;
+              transform: translateY(0px);
+            }
+          }
+
+          /* 4. Keycap Depression &amp; Impact Spark Pop */
+          @keyframes key-press-left {
+            0%, 100% {
+              transform: translate(0px, 0px);
+            }
+            15%, 35% {
+              transform: translate(0px, 3.2px);
+            }
+            45% {
+              transform: translate(0px, 0px);
+            }
+          }
+
+          @keyframes key-press-right {
+            0%, 45%, 100% {
+              transform: translate(0px, 0px);
+            }
+            55%, 82% {
+              transform: translate(0px, 3.2px);
+            }
+            92% {
+              transform: translate(0px, 0px);
+            }
+          }
+
+          @keyframes spark-left {
+            0%, 100% {
+              opacity: 0;
+              transform: scale(0.5);
+            }
+            8% {
+              opacity: 1;
+              transform: scale(1.05);
+            }
+            26% {
+              opacity: 0;
+              transform: scale(1.25);
+            }
+          }
+
+          @keyframes spark-right {
+            0%, 46%, 100% {
+              opacity: 0;
+              transform: scale(0.5);
+            }
+            54% {
+              opacity: 1;
+              transform: scale(1.05);
+            }
+            74% {
+              opacity: 0;
+              transform: scale(1.25);
+            }
+          }
+
+          /* 5. Gentle Coffee Steam Wisp */
+          @keyframes steam-float {
+            0% {
+              opacity: 0;
+              transform: translateY(4px);
+            }
+            40% {
+              opacity: 0.45;
+            }
+            100% {
+              opacity: 0;
+              transform: translateY(-10px);
+            }
+          }
+
+          /* Auto-mode animation bindings */
+          #bongo-cat-svg.mode-auto #cat-head-group {
+            transform-origin: 430px 260px;
+            animation: cat-bob var(--cycle) ease-in-out infinite;
+          }
+          #bongo-cat-svg.mode-auto #paw-left-down {
+            transform-origin: 290px 245px;
+            animation: left-paw-down-anim var(--cycle) linear infinite;
+          }
+          #bongo-cat-svg.mode-auto #paw-left-up {
+            transform-origin: 295px 235px;
+            animation: left-paw-up-anim var(--cycle) ease-out infinite;
+          }
+          #bongo-cat-svg.mode-auto #paw-right-up {
+            transform-origin: 530px 265px;
+            animation: right-paw-up-anim var(--cycle) ease-out infinite;
+          }
+          #bongo-cat-svg.mode-auto #paw-right-down {
+            transform-origin: 515px 280px;
+            animation: right-paw-down-anim var(--cycle) linear infinite;
+          }
+          #bongo-cat-svg.mode-auto #key-cluster-left {
+            animation: key-press-left var(--cycle) ease-out infinite;
+          }
+          #bongo-cat-svg.mode-auto #key-cluster-right {
+            animation: key-press-right var(--cycle) ease-out infinite;
+          }
+          #bongo-cat-svg.mode-auto #impact-left {
+            transform-origin: 268px 258px;
+            animation: spark-left var(--cycle) ease-out infinite;
+          }
+          #bongo-cat-svg.mode-auto #impact-right {
+            transform-origin: 505px 294px;
+            animation: spark-right var(--cycle) ease-out infinite;
+          }
+
+          /* Manual Interactive Keyboard Mode States */
+          #bongo-cat-svg.mode-manual #cat-head-group {
+            transform-origin: 430px 260px;
+            transition: transform 0.07s cubic-bezier(0.22, 1, 0.36, 1);
+          }
+          #bongo-cat-svg.mode-manual.bob-hit #cat-head-group {
+            transform: translateY(4px) scale(1.015, 0.982);
+          }
+
+          /* Manual Left Down / Right Up */
+          #bongo-cat-svg.mode-manual.state-left-down #paw-left-down { opacity: 1; transform: translateY(0); }
+          #bongo-cat-svg.mode-manual.state-left-down #paw-left-up   { opacity: 0; transform: translateY(8px); }
+          #bongo-cat-svg.mode-manual.state-left-down #paw-right-up  { opacity: 1; transform: translateY(-2px); }
+          #bongo-cat-svg.mode-manual.state-left-down #paw-right-down{ opacity: 0; transform: translateY(-6px); }
+          #bongo-cat-svg.mode-manual.state-left-down #key-cluster-left { transform: translateY(3.2px); }
+          #bongo-cat-svg.mode-manual.state-left-down #impact-left   { opacity: 1; }
+          #bongo-cat-svg.mode-manual.state-left-down #impact-right  { opacity: 0; }
+
+          /* Manual Right Down / Left Up */
+          #bongo-cat-svg.mode-manual.state-right-down #paw-left-down { opacity: 0; transform: translateY(-6px); }
+          #bongo-cat-svg.mode-manual.state-right-down #paw-left-up   { opacity: 1; transform: translateY(-2px); }
+          #bongo-cat-svg.mode-manual.state-right-down #paw-right-up  { opacity: 0; transform: translateY(8px); }
+          #bongo-cat-svg.mode-manual.state-right-down #paw-right-down{ opacity: 1; transform: translateY(0); }
+          #bongo-cat-svg.mode-manual.state-right-down #key-cluster-right { transform: translateY(3.2px); }
+          #bongo-cat-svg.mode-manual.state-right-down #impact-right  { opacity: 1; }
+          #bongo-cat-svg.mode-manual.state-right-down #impact-left   { opacity: 0; }
+
+          /* Subtle Steam Animation */
+          .coffee-steam {
+            animation: steam-float 2.8s ease-in-out infinite;
+          }
+          .coffee-steam-2 {
+            animation: steam-float 2.8s ease-in-out 1.4s infinite;
+          }
+        </style>
+
+        <!-- Everything inside the inner canvas is clipped cleanly to the pink frame -->
+        <g clip-path="url(#canvas-clip)">
+
+          <!-- ============================================================ -->
+          <!-- LAYER 1: DESK SURFACE & DIAGONAL DESK LINE                   -->
+          <!-- ============================================================ -->
+          <g id="desk-layer">
+            <!-- Subtle warm off-white desk surface below the diagonal line -->
+            <polygon points="18,215 782,366 782,432 18,432" fill="#fcfcfc"/>
+            <!-- Bold diagonal desk edge line running from mid-left to lower-right -->
+            <line x1="18" y1="215" x2="782" y2="366" stroke="#1e1e1e" stroke-width="6.5" stroke-linecap="round"/>
+          </g>
+
+          <!-- ============================================================ -->
+          <!-- LAYER 2: BONGO CAT TORSO, EARS, FACE & ALTERNATING PAWS      -->
+          <!-- ============================================================ -->
+          <g id="bongo-cat-character">
+
+            <!-- Cat Body / Head Group (clipped slightly at desk line + bobs on keystrokes) -->
+            <g id="cat-head-group">
+              <!-- White Cat Silhouette with Left Ear and Right Ear -->
+              <path d="M 252 252&#10;                   C 278 192, 332 150, 384 132&#10;                   L 404 105&#10;                   Q 408 100, 413 105&#10;                   L 434 136&#10;                   C 482 146, 526 164, 568 191&#10;                   L 605 174&#10;                   Q 611 171, 610 179&#10;                   L 600 225&#10;                   C 612 256, 618 292, 621 334&#10;                   L 246 260 Z" fill="#ffffff" stroke="#1e1e1e" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round"/>
+
+              <!-- Cat Facial Features -->
+              <g id="cat-face">
+                <!-- Left Eye (solid dark circle) -->
+                <circle cx="355" cy="215" r="9.5" fill="#1e1e1e"/>
+                <!-- Tiny subtle eye shine -->
+                <circle cx="352.5" cy="212" r="2.2" fill="#ffffff" opacity="0.85"/>
+
+                <!-- Right Eye (solid dark circle) -->
+                <circle cx="476" cy="242" r="9.5" fill="#1e1e1e"/>
+                <circle cx="473.5" cy="239" r="2.2" fill="#ffffff" opacity="0.85"/>
+
+                <!-- Cute Cat 'w' Mouth -->
+                <path d="M 382 225&#10;                     Q 391 239, 403 227&#10;                     Q 412 243, 425 233" fill="none" stroke="#1e1e1e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+            </g>
+
+          </g>
+
+          <!-- ============================================================ -->
+          <!-- LAYER 3: PERSPECTIVE MECHANICAL KEYBOARD                     -->
+          <!-- ============================================================ -->
+          <g id="keyboard-layer">
+            <!-- Keyboard Outer 3D Chassis Base -->
+            <polygon points="132,311 132,324 527,414 608,354 608,341 224,256" fill="#b8c0cc" stroke="#1e1e1e" stroke-width="6" stroke-linejoin="round"/>
+
+            <!-- Keyboard Top Deck Surface -->
+            <polygon points="132,311 527,401 608,341 224,256" fill="#d8dee8" stroke="#1e1e1e" stroke-width="6" stroke-linejoin="round"/>
+
+            <!-- Keyboard Bevel Edge Highlight Line -->
+            <polyline points="132,311 527,401 608,341" fill="none" stroke="#1e1e1e" stroke-width="5.5" stroke-linejoin="round"/>
+
+            <!-- Static Keycaps Grid (Perspective-projected rows) -->
+            <g id="keyboard-keys" stroke="#1e1e1e" stroke-width="4.2" stroke-linejoin="round">
+              <!-- Row 1 (Top Function/Number Row) -->
+              <polygon points="222,265 256,272.5 243,283 209,275.5" fill="#f7f9fc"/>
+              <polygon points="256,272.5 292,280.5 279,291 243,283" fill="#f7f9fc"/>
+              <polygon points="292,280.5 328,288.5 315,299 279,291" fill="#f7f9fc"/>
+              <polygon points="328,288.5 364,296.5 351,307 315,299" fill="#f7f9fc"/>
+              <polygon points="364,296.5 400,304.5 387,315 351,307" fill="#f7f9fc"/>
+              <polygon points="400,304.5 436,312.5 423,323 387,315" fill="#f7f9fc"/>
+              <polygon points="436,312.5 472,320.5 459,331 423,323" fill="#f7f9fc"/>
+              <polygon points="472,320.5 508,328.5 495,339 459,331" fill="#f7f9fc"/>
+              <polygon points="508,328.5 544,336.5 531,347 495,339" fill="#f7f9fc"/>
+              <polygon points="544,336.5 588,346.2 575,356.7 531,347" fill="#eef2f7"/>
+
+              <!-- Row 2 (QWERTY Row) -->
+              <polygon points="203,279.5 243,288.3 229,299.3 189,290.5" fill="#eef2f7"/>
+              <polygon points="243,288.3 280,296.5 266,307.5 229,299.3" fill="#f7f9fc"/>
+              <polygon points="280,296.5 317,304.7 303,315.7 266,307.5" fill="#f7f9fc"/>
+              <polygon points="317,304.7 354,312.9 340,323.9 303,315.7" fill="#f7f9fc"/>
+              <polygon points="354,312.9 391,321.1 377,332.1 340,323.9" fill="#f7f9fc"/>
+              <polygon points="391,321.1 428,329.3 414,340.3 377,332.1" fill="#f7f9fc"/>
+              <polygon points="428,329.3 465,337.5 451,348.5 414,340.3" fill="#f7f9fc"/>
+              <polygon points="465,337.5 502,345.7 488,356.7 451,348.5" fill="#f7f9fc"/>
+              <polygon points="502,345.7 539,353.9 525,364.9 488,356.7" fill="#f7f9fc"/>
+              <polygon points="539,353.9 571,361 557,372 525,364.9" fill="#eef2f7"/>
+
+              <!-- Row 3 (ASDF Home Row) -->
+              <polygon points="183,294.5 228,304.5 214,315.5 169,305.5" fill="#eef2f7"/>
+              <polygon points="228,304.5 266,313 252,324 214,315.5" fill="#f7f9fc"/>
+              <polygon points="266,313 304,321.5 290,332.5 252,324" fill="#f7f9fc"/>
+              <polygon points="304,321.5 342,330 328,341 290,332.5" fill="#f7f9fc"/>
+              <polygon points="342,330 380,338.5 366,349.5 328,341" fill="#f7f9fc"/>
+              <polygon points="380,338.5 418,347 404,358 366,349.5" fill="#f7f9fc"/>
+              <polygon points="418,347 456,355.5 442,366.5 404,358" fill="#f7f9fc"/>
+              <polygon points="456,355.5 494,364 480,375 442,366.5" fill="#f7f9fc"/>
+              <polygon points="494,364 553,377 539,388 480,375" fill="#eef2f7"/>
+
+              <!-- Row 4 (Bottom Modifiers + Long Spacebar Row) -->
+              <polygon points="163,309.5 204,318.6 190,329.8 149,320.7" fill="#eef2f7"/>
+              <polygon points="204,318.6 244,327.5 230,338.7 190,329.8" fill="#eef2f7"/>
+              <!-- Long Spacebar -->
+              <polygon points="244,327.5 426,368 412,379.2 230,338.7" fill="#ffffff"/>
+              <polygon points="426,368 466,376.9 452,388.1 412,379.2" fill="#eef2f7"/>
+              <polygon points="466,376.9 501,384.7 487,395.9 452,388.1" fill="#eef2f7"/>
+              <polygon points="501,384.7 535,392.3 521,403.5 487,395.9" fill="#eef2f7"/>
+            </g>
+
+            <!-- Reactive Animated Key Clusters (Depress when paws slap down) -->
+            <g id="key-cluster-left" stroke="#1e1e1e" stroke-width="4.2" stroke-linejoin="round">
+              <polygon points="243,288.3 280,296.5 266,307.5 229,299.3" fill="#fce4e8"/>
+              <polygon points="280,296.5 317,304.7 303,315.7 266,307.5" fill="#fce4e8"/>
+            </g>
+
+            <g id="key-cluster-right" stroke="#1e1e1e" stroke-width="4.2" stroke-linejoin="round">
+              <polygon points="465,337.5 502,345.7 488,356.7 451,348.5" fill="#fce4e8"/>
+              <polygon points="494,364 553,377 539,388 480,375" fill="#fce4e8"/>
+            </g>
+          </g>
+
+          <!-- ============================================================ -->
+          <!-- LAYER 4: ANIMATED CAT PAWS & IMPACT SPARKS (IN FRONT OF KB)  -->
+          <!-- ============================================================ -->
+          <g id="cat-paws-layer">
+
+            <!-- LEFT PAW: DOWN STATE (Slapping onto left keys, hiding toe beans) -->
+            <g id="paw-left-down">
+              <path d="M 274 220&#10;                   C 245 245, 224 274, 240 288&#10;                   C 254 298, 294 282, 329 266" fill="#ffffff" stroke="#1e1e1e" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+
+            <!-- LEFT PAW: UP STATE (Lifted in the air showing pink toe beans) -->
+            <g id="paw-left-up" opacity="0">
+              <path d="M 262 246&#10;                   C 254 212, 272 184, 298 188&#10;                   C 322 192, 334 222, 326 256" fill="#ffffff" stroke="#1e1e1e" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- Soft Pink Toe Beans (#f4b8c1) -->
+              <ellipse cx="283" cy="206" rx="4.2" ry="5.5" transform="rotate(-14 283 206)" fill="#f4b8c1"/>
+              <ellipse cx="297" cy="203" rx="4.2" ry="5.5" fill="#f4b8c1"/>
+              <ellipse cx="310" cy="209" rx="4.2" ry="5.5" transform="rotate(16 310 209)" fill="#f4b8c1"/>
+              <ellipse cx="296" cy="222" rx="9" ry="7.2" fill="#f4b8c1"/>
+            </g>
+
+            <!-- RIGHT PAW: UP STATE (Lifted showing pink toe beans â€” matches reference pose!) -->
+            <g id="paw-right-up">
+              <path d="M 505 294&#10;                   C 492 262, 496 232, 520 229&#10;                   C 542 227, 560 250, 566 276" fill="#ffffff" stroke="#1e1e1e" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- Soft Pink Toe Beans (#f4b8c1) -->
+              <ellipse cx="513" cy="249" rx="4" ry="5.2" transform="rotate(-18 513 249)" fill="#f4b8c1"/>
+              <ellipse cx="525" cy="244" rx="4" ry="5.2" fill="#f4b8c1"/>
+              <ellipse cx="538" cy="249" rx="4" ry="5.2" transform="rotate(18 538 249)" fill="#f4b8c1"/>
+              <ellipse cx="526" cy="264" rx="8.8" ry="7" fill="#f4b8c1"/>
+            </g>
+
+            <!-- RIGHT PAW: DOWN STATE (Slapping down onto right keys, hiding toe beans) -->
+            <g id="paw-right-down" opacity="0">
+              <path d="M 556 266&#10;                   C 535 288, 502 316, 518 331&#10;                   C 534 344, 566 322, 582 296" fill="#ffffff" stroke="#1e1e1e" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+
+            <!-- Tiny Comic Impact Sparks on Key Slap -->
+            <g id="impact-left" opacity="0" stroke="#1e1e1e" stroke-width="3.5" stroke-linecap="round">
+              <line x1="226" y1="264" x2="216" y2="255"/>
+              <line x1="219" y1="278" x2="207" y2="276"/>
+              <line x1="238" y1="254" x2="233" y2="243"/>
+            </g>
+
+            <g id="impact-right" opacity="0" stroke="#1e1e1e" stroke-width="3.5" stroke-linecap="round">
+              <line x1="504" y1="316" x2="493" y2="309"/>
+              <line x1="498" y1="331" x2="486" y2="331"/>
+              <line x1="517" y1="306" x2="513" y2="295"/>
+            </g>
+          </g>
+
+          <!-- ============================================================ -->
+          <!-- LAYER 5: CHUNKY 3/4 COMPUTER MONITOR (LEFT FOREGROUND)       -->
+          <!-- ============================================================ -->
+          <g id="monitor-layer">
+            <!-- Monitor Stand Base Foot -->
+            <polygon points="18,351 66,342 115,356 115,367 63,399 18,386" fill="#b8c0cc" stroke="#1e1e1e" stroke-width="6.5" stroke-linejoin="round"/>
+            <!-- Monitor Stand Base Top Surface -->
+            <polygon points="18,351 66,342 115,356 63,388 18,375" fill="#e4e8ef" stroke="#1e1e1e" stroke-width="6.5" stroke-linejoin="round"/>
+
+            <!-- Monitor Vertical Neck Column -->
+            <polygon points="18,266 32,268 32,356 18,358" fill="#9aa3b2" stroke="#1e1e1e" stroke-width="6.5" stroke-linejoin="round"/>
+
+            <!-- Monitor Top Roof Housing (3/4 perspective) -->
+            <polygon points="18,18 40,18 219,59 205,72 18,28" fill="#eef2f7" stroke="#1e1e1e" stroke-width="6.5" stroke-linejoin="round"/>
+
+            <!-- Monitor Right-Side Front Bezel Edge -->
+            <polygon points="205,72 219,59 219,308 205,319" fill="#a3acb9" stroke="#1e1e1e" stroke-width="6.5" stroke-linejoin="round"/>
+
+            <!-- Monitor Main Side/Back Shell Panel -->
+            <polygon points="18,28 205,72 205,319 18,274" fill="#d5dbe4" stroke="#1e1e1e" stroke-width="6.5" stroke-linejoin="round"/>
+
+            <!-- Subtle Grey Decorative Vent / Logo Markings on Back Panel (matching reference) -->
+            <g fill="#9ba3b0" opacity="0.9">
+              <!-- Curved top emblem loop -->
+              <path d="M 18 89 C 38 84, 41 101, 18 112" fill="none" stroke="#9ba3b0" stroke-width="6.5" stroke-linecap="round"/>
+              <!-- Upper rectangular vent block -->
+              <polygon points="18,125 41,130 41,158 18,153"/>
+              <!-- Lower rectangular vent block -->
+              <polygon points="18,167 41,172 41,200 18,195"/>
+            </g>
+          </g>
+
+          <!-- ============================================================ -->
+          <!-- LAYER 6: TAKEAWAY COFFEE CUP (RIGHT FOREGROUND)              -->
+          <!-- ============================================================ -->
+          <g id="coffee-cup-layer">
+            <!-- Subtle Coffee Steam Wisps -->
+            <path class="coffee-steam" d="M 678 272 Q 672 260, 680 248" fill="none" stroke="#b8c0cc" stroke-width="3.5" stroke-linecap="round"/>
+            <path class="coffee-steam-2" d="M 702 270 Q 708 258, 700 246" fill="none" stroke="#b8c0cc" stroke-width="3.5" stroke-linecap="round"/>
+
+            <!-- Cup Main Tapered White Body -->
+            <path d="M 648 334&#10;                 L 658 411&#10;                 C 661 426, 721 426, 724 411&#10;                 L 734 334 Z" fill="#ffffff" stroke="#1e1e1e" stroke-width="6" stroke-linejoin="round"/>
+
+            <!-- Grey Cardboard Cup Sleeve -->
+            <path d="M 651 360&#10;                 C 668 370, 714 370, 731 360&#10;                 L 727 393&#10;                 C 710 403, 672 403, 655 393 Z" fill="#9299a6" stroke="#1e1e1e" stroke-width="5.5" stroke-linejoin="round"/>
+
+            <!-- Cup Lid Lower Rim Collar -->
+            <path d="M 642 315&#10;                 L 642 328&#10;                 C 642 343, 740 343, 740 328&#10;                 L 740 315 Z" fill="#9299a6" stroke="#1e1e1e" stroke-width="6" stroke-linejoin="round"/>
+
+            <!-- Cup Lid Upper Tier -->
+            <ellipse cx="691" cy="314" rx="49" ry="14.5" fill="#b8c0cc" stroke="#1e1e1e" stroke-width="6"/>
+
+            <!-- Cup Lid Inner Crown -->
+            <path d="M 651 310&#10;                 L 653 299&#10;                 C 655 287, 727 287, 729 299&#10;                 L 731 310&#10;                 C 725 321, 657 321, 651 310 Z" fill="#b8c0cc" stroke="#1e1e1e" stroke-width="5.5" stroke-linejoin="round"/>
+
+            <!-- Cup Lid Top Surface -->
+            <ellipse cx="691" cy="298" rx="38" ry="10.5" fill="#d5dbe4" stroke="#1e1e1e" stroke-width="5"/>
+
+            <!-- Sipping Hole Slot -->
+            <ellipse cx="708" cy="296" rx="6.5" ry="2.5" fill="#1e1e1e"/>
+          </g>
+
+          <!-- Inner Pink Border Stroke Overlay for Ultra-Crisp Edge -->
+          <rect x="18" y="18" width="764" height="414" fill="none" stroke="#1e1e1e" stroke-width="2" opacity="0.08"/>
+        </g>
+  </svg>
+</svg>

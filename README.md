@@ -1,4 +1,6 @@
 <picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 720px)" srcset="assets/hero-dark-mobile.svg">
+  <source media="(prefers-color-scheme: light) and (max-width: 720px)" srcset="assets/hero-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <img src="assets/hero-light.svg" alt="Ufuk Bakan — Senior Software Engineer. Systems, interfaces and the tools between them." width="100%">
 </picture>
